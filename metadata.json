@@ -1,0 +1,6 @@
+{
+  "name": "Hyderabad Traffic and Mobility Dashboard",
+  "description": "An interactive smart-city dashboard exploring traffic conditions, interactive Hyderabad map, public transport, road safety, air quality, and mobility analytics using demonstration data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
